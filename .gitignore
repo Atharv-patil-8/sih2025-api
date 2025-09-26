@@ -1,0 +1,9 @@
+# compiled python files
+*.pyc
+__pycache__/
+
+# env files that contain secrets
+*.env
+
+# local config (do NOT commit real credentials)
+sih2025api/settings.py
